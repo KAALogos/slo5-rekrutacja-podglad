@@ -1,3 +1,4 @@
-# Podgląd rekrutacji SLO 5
+# Podgląd roboczy rekrutacji SLO nr 5 STO
 
-Roboczy podgląd nowej podstrony rekrutacji. Zawartość jest zaszyfrowana hasłem (AES, StatiCrypt). Strona nie jest indeksowana.
+Roboczy podgląd podstrony „Rekrutacja 2027/28” dla zespołu rekrutacyjnego.
+Zawartość jest zaszyfrowana hasłem (AES, StatiCrypt) i wyłączona z indeksowania (`noindex, nofollow`).
